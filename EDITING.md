@@ -13,7 +13,8 @@ All text, date, countdown, scratch-card details, galleries, venue, BGM, and medi
 - **Scratch-to-Reveal Card (`scratchCard`)**: `day`, `date`, `monthYear`, `city`
 - **Invitation Message (`story`)**: `script`, `title`, `text`
 - **Showroom Showcase (`showroomMoment`)**: `script`, `captionTitle`, `captionText`
-- **Brand Galleries & Inauguration (`galleries[]`)**: Simpolo Gallery, RAK Gallery, GROHE Gallery, American Standard Gallery, and Grand Inauguration Ceremony
+- **Inauguration Programme (`programme[]`)**: Ribbon Cutting (`10:00 AM`), Inaugural Lunch, and Sreenivasa Kalyana Pooja with the blessings of Lord Balaji
+- **Brand Galleries (`galleries[]`)**: Simpolo Gallery, RAK Gallery, GROHE Gallery, and American Standard Gallery
 - **Venue (`venue`)**: `title`, `subtitle`, `address`, `mapQuery`
 - **Assets (`assets`)**:
   - `editable/assets/teja-opening.mp4` — Opening door-reveal MP4

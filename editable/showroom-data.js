@@ -37,6 +37,46 @@ window.SHOWROOM_DATA = {
     captionText: "Expansive architectural displays, designer surface galleries, and world-leading bathware collections brought together under one roof."
   },
 
+  programme: [
+    {
+      name: "Ribbon Cutting",
+      subtitle: "Grand Inauguration Ceremony",
+      note: "Auspicious ribbon cutting and ceremonial lamp lighting marking the opening of Tirupati's biggest Tiles & Sanitaryware showroom.",
+      col1Label: "Date",
+      col1Value: "25 December 2026",
+      col2Label: "Time",
+      col2Value: "10:00 AM",
+      col3Label: "Venue",
+      col3Value: "Teja 3rd Branch, Tirupati",
+      icon: "✦"
+    },
+    {
+      name: "Inaugural Lunch",
+      subtitle: "Warm Hospitality & Gathering",
+      note: "Following the ribbon cutting, join us for a festive lunch in warm celebration with guests, partners, and well-wishers.",
+      col1Label: "Date",
+      col1Value: "25 December 2026",
+      col2Label: "Schedule",
+      col2Value: "After Ribbon Cutting",
+      col3Label: "Venue",
+      col3Value: "Teja Showroom, Tirupati",
+      icon: "✧"
+    },
+    {
+      name: "Sreenivasa Kalyana Pooja",
+      subtitle: "Celebrated in a Grand Way · Blessings of Lord Balaji",
+      note: "Following lunch, sacred Sreenivasa Kalyana Pooja conducted in a grand way seeking the divine blessings of Lord Balaji for auspicious beginnings.",
+      col1Label: "Date",
+      col1Value: "25 December 2026",
+      col2Label: "Schedule",
+      col2Value: "After Lunch",
+      col3Label: "Blessings",
+      col3Value: "Lord Balaji · Tirupati",
+      icon: "❋",
+      featured: true
+    }
+  ],
+
   galleries: [
     {
       name: "Simpolo Gallery",
@@ -85,19 +125,6 @@ window.SHOWROOM_DATA = {
       col3Label: "Zone",
       col3Value: "American Standard Gallery",
       icon: "✧"
-    },
-    {
-      name: "Grand Inauguration",
-      company: "With Blessings of Lord Balaji",
-      note: "Auspicious ribbon-cutting and lamp lighting ceremony celebrating the opening of Tirupati's biggest Tiles & Sanitaryware showroom.",
-      col1Label: "Date",
-      col1Value: "25 December 2026",
-      col2Label: "Time",
-      col2Value: "10:00 AM Onwards",
-      col3Label: "Venue",
-      col3Value: "3rd Branch, Tirupati",
-      icon: "❋",
-      featured: true
     }
   ],
 
