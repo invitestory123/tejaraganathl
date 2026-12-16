@@ -140,7 +140,8 @@ window.SHOWROOM_DATA = {
   },
 
   assets: {
-    welcomeImage: "./editable/assets/entrance-first-frame.png",
+    video: "./editable/assets/teja-opening.mp4",
+    videoPoster: "./editable/assets/entrance-first-frame.png",
     heroArt: "./editable/assets/hero-art.png",
     showroomImage: "./editable/assets/showroom.jpg",
     logoImage: "./editable/assets/teja-logo.jpg",

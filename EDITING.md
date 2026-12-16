@@ -17,7 +17,8 @@ All text, date, countdown, scratch-card details, galleries, venue, BGM, and medi
 - **Brand Galleries (`galleries[]`)**: Simpolo Gallery, RAK Gallery, GROHE Gallery, and American Standard Gallery
 - **Venue (`venue`)**: `title`, `subtitle`, `address`, `mapQuery`
 - **Assets (`assets`)**:
-  - `editable/assets/entrance-first-frame.png` — Entrance cover image
+  - `editable/assets/teja-opening.mp4` — Opening door-reveal MP4 (default template intro with couple removed)
+  - `editable/assets/entrance-first-frame.png` — First frame poster for entrance doors
   - `editable/assets/hero-art.png` — Hero artwork
   - `editable/assets/showroom.jpg` — Teja Tiles & Sanitaryware 3rd branch showroom photo
   - `editable/assets/teja-logo.jpg`, `teja-logo-mark.png`, `teja-logo-gold.png` — Registered TEJA logo
